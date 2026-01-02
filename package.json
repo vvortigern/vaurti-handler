@@ -1,0 +1,36 @@
+{
+  "name": "vaurti-handler",
+  "version": "1.0.0",
+  "description": "Le handler Discord.js.",
+  "main": "src/index.js",
+  "type": "module",
+"scripts": {
+  "start": "node src/manager.js",
+  "dev": "nodemon src/index.js",
+  "standalone": "node src/index.js" 
+},
+  "keywords": [
+    "discord.js",
+    "handler",
+    "framework",
+    "vaurti",
+    "modular",
+    "bot"
+  ],
+  "author": "Vortigern",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3",
+    "glob": "^13.0.0",
+    "table": "^6.9.0",
+    "winston": "^3.19.0",
+    "zod": "^4.3.4"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2",
+    "nodemon": "^3.1.11",
+    "prettier": "^3.7.4"
+  }
+}

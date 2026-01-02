@@ -1,0 +1,5 @@
+{
+    "COMMAND_ERROR": "❌ An error occurred while executing /{command}.",
+    "RELOAD_SUCCESS": "✅ Module {name} has been successfully injected.",
+    "I18NTEST": "This is a test!"
+}
