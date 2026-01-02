@@ -4,11 +4,11 @@
 [![Node.js](https://img.shields.io/badge/Node.js-v18+-green.svg?style=for-the-badge&logo=node.js)](https://nodejs.org)
 [![Architecture](https://img.shields.io/badge/Architecture-Modular-orange.svg?style=for-the-badge)](https://github.com/vvortigern)
 
-**Vaurti-Handler** est le framework Discord.js le plus puissant et le plus modulaire du marché. Conçu pour la performance brute, il intègre nativement des fonctionnalités de niveau entreprise pour les développeurs qui ne veulent faire aucun compromis.
+**Vaurti-Handler** est le template Discord.js le plus puissant et le plus modulaire du marché. Conçu pour la performance brute, il intègre nativement des fonctionnalités de niveau entreprise pour les développeurs qui ne veulent faire aucun compromis.
 
 
 
-## 🚀 Pourquoi "Monstrueux" ?
+## 🚀 Pourquoi lui ?
 
 * **⚡ ESM Native :** Utilise les modules ECMAScript pour une vitesse de chargement et d'exécution maximale.
 * **🛡️ Validation Zod :** Chaque commande, événement ou composant est validé par schéma avant le chargement. Zéro crash au démarrage.
